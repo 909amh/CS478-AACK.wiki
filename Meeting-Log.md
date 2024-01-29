@@ -1,14 +1,14 @@
-###Meeting Date
+### Meeting Date
 January 21, 2024
 
-###Duration
+### Duration
 20 minutes
 
-###Absent
+### Absent
 Ahmad
 
 
-###Meeting Summary
+### Meeting Summary
 Discussed the division of responsibilities for the project proposal.
 Addison: Project Overview, Requirements
 Cathy: Motivation
@@ -17,17 +17,17 @@ Ahmad: Risks
 Pulled git repository to local machine
 
 
-###Meeting Date
+### Meeting Date
 January 28, 2024
 
-###Duration
+### Duration
 20 minutes
 
-###Absent
+### Absent
 
 
 
-###Meeting Summary
+### Meeting Summary
 Discussed who is doing what for the project proposal presentation
 Addison: Project Overview, Requirements
 Cathy: Motivation
