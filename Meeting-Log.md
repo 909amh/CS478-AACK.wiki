@@ -21,7 +21,7 @@ Pulled git repository to local machine
 January 28, 2024
 
 ### Duration
-20 minutes
+25 minutes
 
 ### Absent
 
