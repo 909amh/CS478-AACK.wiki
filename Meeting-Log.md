@@ -1,0 +1,43 @@
+###Meeting Date
+January 21, 2024
+
+###Duration
+20 minutes
+
+###Absent
+Ahmad
+
+
+###Meeting Summary
+Discussed the division of responsibilities for the project proposal.
+Addison: Project Overview, Requirements
+Cathy: Motivation
+Kenneth: Feasibility
+Ahmad: Risks
+Pulled git repository to local machine
+
+
+###Meeting Date
+January 28, 2024
+
+###Duration
+20 minutes
+
+###Absent
+
+
+
+###Meeting Summary
+Discussed who is doing what for the project proposal presentation
+Addison: Project Overview, Requirements
+Cathy: Motivation
+Kenneth: Feasibility
+Ahmad: Risks
+
+Started deciding on a dataset for training images.
+
+Discussed the possibility of making a tool to silhouette normal images of Pokémon
+
+
+
+
