@@ -37,7 +37,17 @@ Ahmad: Risks
 Started deciding on a dataset for training images.
 
 Discussed the possibility of making a tool to silhouette normal images of Pokémon
+---
+### Meeting Date
+February 4, 2024
+
+### Duration
+20 minutes
+
+### Absent
 
 
+### Meeting Summary
+Set up everybody's development environment.
 
 
