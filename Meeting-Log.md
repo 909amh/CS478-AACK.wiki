@@ -48,6 +48,19 @@ February 4, 2024
 
 
 ### Meeting Summary
-Set up everybody's development environment.
+Made 10 user storys.
+---
+### Meeting Date
+February 10, 2024
+
+### Duration
+40 minutes
+
+### Absent
+
+
+### Meeting Summary
+Created issue board project
+Created 10 user storys
 
 
