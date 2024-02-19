@@ -60,7 +60,34 @@ February 10, 2024
 
 
 ### Meeting Summary
+Started on UML Diagram
+Discussed was
+---
+### Meeting Date
+February 10, 2024
+
+### Duration
+40 minutes
+
+### Absent
+
+
+### Meeting Summary
 Created issue board project
 Created 10 user storys
+
+---
+### Meeting Date
+February 18, 2024
+
+### Duration
+45 minutes
+
+### Absent
+
+
+### Meeting Summary
+Started the UML diagram
+Discussed ways to make the project more complicated.
 
 
