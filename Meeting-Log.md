@@ -87,7 +87,20 @@ February 18, 2024
 
 
 ### Meeting Summary
-Started the UML diagram
-Discussed ways to make the project more complicated.
+Merged changes from this week
+Assigned our new tasks, I plan to assign them through git tonight or tomorrow.
+Taught basic git branches
+---
+### Meeting Date
+March 14, 2024
+
+### Duration
+45 minutes
+
+### Absent
+
+
+### Meeting Summary
+Did some git merges to get everyone used to the workflow.
 
 
