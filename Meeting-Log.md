@@ -104,3 +104,22 @@ March 14, 2024
 Did some git merges to get everyone used to the workflow.
 
 
+### Meeting Summary
+Merged changes from this week
+Assigned our new tasks, I plan to assign them through git tonight or tomorrow.
+Taught basic git branches
+---
+
+### Meeting Date
+March 19, 2024
+
+### Duration
+30 minutes
+
+### Absent
+
+
+### Meeting Summary
+Merged in v1 of the image silhouetter and added the ability to draw on a canvas and erase.
+
+
