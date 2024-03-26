@@ -120,6 +120,20 @@ March 19, 2024
 
 
 ### Meeting Summary
-Merged in v1 of the image silhouetter and added the ability to draw on a canvas and erase.
+Merged in v1 of the image silhouette and added the ability to draw on a canvas and erase.
 
+---
+
+### Meeting Date
+March 26, 2024
+
+### Duration
+45 minutes
+
+### Absent
+
+### Meeting Summary
+Organized and discussed what we would talk about for the presentation
+Merged silhouette folder
+Merged Pen eraser
 
