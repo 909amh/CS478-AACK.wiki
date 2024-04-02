@@ -137,3 +137,19 @@ Organized and discussed what we would talk about for the presentation
 Merged silhouette folder
 Merged Pen eraser
 
+---
+### Meeting Date
+March 26, 2024
+
+### Duration
+30 minutes
+
+### Absent
+
+### Meeting Summary
+Discussed Next Steps
+Assigned new tasks
+Discussed meeting to help Kenneth with his part
+
+
+
