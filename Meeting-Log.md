@@ -151,5 +151,16 @@ Discussed Next Steps
 Assigned new tasks
 Discussed meeting to help Kenneth with his part
 
+---
+### Meeting Date
+April 9, 2024
 
+### Duration
+30 minutes
+
+### Absent
+
+
+### Meeting Summary
+Showed the professor our progress and discussed plans for the final week of the sprint.
 
