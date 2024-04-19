@@ -164,3 +164,15 @@ April 9, 2024
 ### Meeting Summary
 Showed the professor our progress and discussed plans for the final week of the sprint.
 
+---
+### Meeting Date
+April 19, 2024
+
+### Duration
+50 minutes
+
+### Absent
+
+
+### Meeting Summary
+Wrapped up the code, Cathy is going to do a tiny bit more. Organized presentation
